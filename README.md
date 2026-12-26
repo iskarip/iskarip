@@ -11,7 +11,10 @@
 
 ## Perfil profesional
 
-Estudiante de Analista Programador Universitario en la UNPSJB.
+Estudiante de tercer año de Analista Programador Universitario en la
+UNPSJB, con 10 de 18 cursadas aprobadas. Tengo conocimientos
+de programación en Java, programación orientada a objetos y bases
+de datos.
 
 ## Habilidades técnicas
 
